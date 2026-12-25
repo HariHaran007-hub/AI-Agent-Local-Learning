@@ -1,0 +1,29 @@
+
+# Core LangChain packages
+langchain
+langchain-core
+langgraph
+
+# LLM providers
+langchain-groq
+langchain-google-genai
+langchain-openai
+langchain-ollama
+
+# Environment variables
+python-dotenv
+
+# API development
+fastapi
+uvicorn
+
+# Data validation
+pydantic
+
+# HTTP requests
+httpx
+requests
+
+# Development utilities
+ipykernel
+jupyter
