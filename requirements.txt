@@ -1,21 +1,53 @@
+# Consolidated requirements.txt from all 10 sub-project requirements.txt files.
+# Minimum versions reflect the highest version specified across the repository
+# so pip can resolve compatible releases together.
 
-# Core LangChain packages
-langchain
-langchain-core
-langgraph
+# Core LangChain & LangGraph ecosystem
+langchain>=1.3.16
+langchain-core>=1.6.0
+langchain-community>=0.4.2
+langchain-text-splitters>=1.1.2
+langchainhub
+langgraph>=1.2.11
+langgraph-checkpoint-sqlite>=3.1.0
+langsmith
+langchain-classic
 
-# LLM providers
-langchain-groq
-langchain-google-genai
-langchain-openai
+# LLM providers & integrations
+openai
+langchain-openai>=1.2.1
+langchain-groq>=1.1.3
+langchain-google-genai>=4.2.4
+langchain-huggingface>=1.2.2
+litellm>=1.96.2
+langchain-litellm>=0.7.0
+langchain-openrouter
 langchain-ollama
+langchain-google-vertexai
 
-# Environment variables
-python-dotenv
+# Vector stores, embeddings & document processing
+faiss-cpu>=1.14.3
+pinecone>=7.3.0
+langchain-pinecone>=0.2.13
+sentence-transformers>=6.0.0
+pypdf>=6.13.2
 
-# API development
-fastapi
-uvicorn
+# Search & web scraping
+tavily-python>=0.7.26
+langchain-tavily>=0.2.18
+beautifulsoup4>=4.15.0
+readability-lxml
+trafilatura
+requests>=2.31.0
+lxml>=5.0.0
+
+# Validation, data, UI & utilities
+pydantic>=2.10.4
+pandas>=2.3.3
+streamlit>=1.58.0
+python-dotenv>=1.2.3
+rich>=13.7.0
+
 
 # Data validation
 pydantic
@@ -27,3 +59,9 @@ requests
 # Development utilities
 ipykernel
 jupyter
+
+
+## Adding the dependencies during studying
+email-validator
+
+
